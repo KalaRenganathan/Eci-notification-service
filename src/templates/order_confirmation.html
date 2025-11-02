@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <body>
+    <p>Hi {{ (p.get('customer') or {}).get('name', 'Customer') }},</p>
+    <p>Your order <b>{{ p.get('orderNumber', 'N/A') }}</b> has been confirmed.</p>
+    <ul>
+      {% for it in p.get('items', []) %}
+      <li>{{ it.get('qty', 1) }} x {{ it.get('name', 'Item') }} ({{ it.get('sku','SKU') }}) - {{ it.get('price', 0) }} {{ p.get('currency','USD') }}</li>
+      {% endfor %}
+    </ul>
+    <p>Total: <b>{{ p.get('total', 0) }} {{ p.get('currency','USD') }}</b></p>
+  </body>
+</html>

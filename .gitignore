@@ -1,0 +1,24 @@
+# Secrets & env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Venv & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Logs / build
+*.log
+staticfiles/
+
+# Local DB/data
+*.sqlite3
+*mysql*/
+*postgres*/
